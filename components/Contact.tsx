@@ -46,31 +46,31 @@ const Contact: React.FC = () => {
     <Section id="contact" title="Get In Touch" className="mb-20">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
         <div className="space-y-6">
-          <p className="text-lg text-slate-300 leading-relaxed">
+          <p className="text-lg text-slate-600 leading-relaxed">
             I'm currently looking for new opportunities in AI/ML Engineering and Data Science.
             Whether you have a question or just want to say hi, feel free to drop a message!
           </p>
 
           <div className="flex flex-col gap-4 mt-8">
-            <a href={`mailto:${RESUME_DATA.contact.email}`} className="flex items-center gap-4 text-slate-300 hover:text-accent transition-colors p-4 bg-slate-800/50 rounded-lg border border-slate-700 hover:border-accent">
+            <a href={`mailto:${RESUME_DATA.contact.email}`} className="flex items-center gap-4 text-slate-600 hover:text-accent transition-colors p-4 bg-slate-50 rounded-lg border border-slate-200 hover:border-accent">
               <Mail className="text-accent" />
               <span>{RESUME_DATA.contact.email}</span>
             </a>
-            <div className="flex items-center gap-4 text-slate-300 p-4 bg-slate-800/50 rounded-lg border border-slate-700">
+            <div className="flex items-center gap-4 text-slate-600 p-4 bg-slate-50 rounded-lg border border-slate-200">
               <Phone className="text-accent" />
               <span>{RESUME_DATA.contact.phone}</span>
             </div>
-            <div className="flex items-center gap-4 text-slate-300 p-4 bg-slate-800/50 rounded-lg border border-slate-700">
+            <div className="flex items-center gap-4 text-slate-600 p-4 bg-slate-50 rounded-lg border border-slate-200">
               <MapPin className="text-accent" />
               <span>{RESUME_DATA.contact.location}</span>
             </div>
           </div>
 
           <div className="flex gap-4 mt-6">
-            <a href={RESUME_DATA.contact.linkedin} className="p-3 bg-slate-800 rounded-full hover:bg-accent hover:text-primary transition-all duration-300">
+            <a href={RESUME_DATA.contact.linkedin} className="p-3 bg-slate-100 rounded-full hover:bg-accent hover:text-white transition-all duration-300">
               <FaLinkedin size={24} />
             </a>
-            <a href={RESUME_DATA.contact.github} className="p-3 bg-slate-800 rounded-full hover:bg-white hover:text-primary transition-all duration-300">
+            <a href={RESUME_DATA.contact.github} className="p-3 bg-slate-100 rounded-full hover:bg-slate-800 hover:text-white transition-all duration-300">
               <FaGithub size={24} />
             </a>
           </div>
@@ -79,51 +79,51 @@ const Contact: React.FC = () => {
         <form className="space-y-4" onSubmit={handleSubmit}>
           <div className="grid grid-cols-2 gap-4">
             <div className="space-y-2">
-              <label className="text-sm font-medium text-slate-400">Name</label>
+              <label className="text-sm font-medium text-slate-600">Name</label>
               <input
                 type="text"
                 name="name"
                 value={form.name}
                 onChange={handleChange}
                 required
-                className="w-full bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all"
+                className="w-full bg-white border border-slate-200 rounded-lg p-3 text-slate-900 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all"
                 placeholder="John Doe"
               />
             </div>
             <div className="space-y-2">
-              <label className="text-sm font-medium text-slate-400">Email</label>
+              <label className="text-sm font-medium text-slate-600">Email</label>
               <input
                 type="email"
                 name="email"
                 value={form.email}
                 onChange={handleChange}
                 required
-                className="w-full bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all"
+                className="w-full bg-white border border-slate-200 rounded-lg p-3 text-slate-900 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all"
                 placeholder="john@example.com"
               />
             </div>
           </div>
           <div className="space-y-2">
-            <label className="text-sm font-medium text-slate-400">Subject</label>
+            <label className="text-sm font-medium text-slate-600">Subject</label>
             <input
               type="text"
               name="subject"
               value={form.subject}
               onChange={handleChange}
               required
-              className="w-full bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all"
+              className="w-full bg-white border border-slate-200 rounded-lg p-3 text-slate-900 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all"
               placeholder="Project Inquiry"
             />
           </div>
           <div className="space-y-2">
-            <label className="text-sm font-medium text-slate-400">Message</label>
+            <label className="text-sm font-medium text-slate-600">Message</label>
             <textarea
               name="message"
               value={form.message}
               onChange={handleChange}
               required
               rows={4}
-              className="w-full bg-slate-800/50 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all"
+              className="w-full bg-white border border-slate-200 rounded-lg p-3 text-slate-900 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all"
               placeholder="Your message here..."
             />
           </div>

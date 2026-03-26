@@ -21,7 +21,7 @@ const App: React.FC = () => {
         <Contact />
       </main>
 
-      <footer className="py-8 text-center text-slate-600 text-sm border-t border-slate-800">
+      <footer className="py-8 text-center text-slate-500 text-sm border-t border-slate-200">
         <p>© {new Date().getFullYear()} Bhavya Agarwal. All rights reserved.</p>
         <p className="mt-2">Built with React, TypeScript, and Tailwind CSS.</p>
       </footer>

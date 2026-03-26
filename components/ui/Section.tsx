@@ -19,7 +19,7 @@ const Section: React.FC<SectionProps> = ({ id, title, children, className = "" }
           viewport={{ once: true }}
           className="mb-12"
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-100 flex items-center gap-3">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-800 flex items-center gap-3">
             <span className="text-accent text-2xl">#</span> {title}
           </h2>
           <div className="h-1 w-20 bg-gradient-to-r from-accent to-secondary mt-4 rounded-full" />

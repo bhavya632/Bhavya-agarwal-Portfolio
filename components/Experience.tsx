@@ -17,7 +17,7 @@ const Experience: React.FC = () => {
     <Section id="experience" title="Experience & Leadership">
       <div className="relative container mx-auto px-0 md:px-4">
         {/* Vertical Line */}
-        <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-slate-800 transform md:-translate-x-1/2"></div>
+        <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-slate-200 transform md:-translate-x-1/2"></div>
 
         {fullTimeline.map((item, index) => (
           <motion.div
@@ -31,25 +31,25 @@ const Experience: React.FC = () => {
             }`}
           >
             {/* Timeline Dot */}
-            <div className="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-primary border-2 border-accent rounded-full z-10 mt-1.5"></div>
+            <div className="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-white border-2 border-accent rounded-full z-10 mt-1.5"></div>
 
             {/* Content Spacer for formatting */}
             <div className="hidden md:block w-1/2" />
 
             {/* Content Box */}
             <div className="w-full md:w-1/2 pl-12 md:text-left">
-              <div className="bg-slate-800/30 p-6 rounded-2xl border border-slate-700/50 hover:bg-slate-800/60 transition-all duration-300">
+              <div className="bg-white p-6 rounded-2xl border border-slate-200 hover:bg-slate-50 transition-all duration-300 shadow-sm">
                 <span className={`text-xs font-bold uppercase tracking-wider mb-2 inline-block px-2 py-0.5 rounded ${
                   item.type === 'Leadership' ? 'bg-secondary/20 text-secondary' : 'bg-accent/20 text-accent'
                 }`}>
                   {item.type}
                 </span>
-                <h3 className="text-xl font-bold text-white mb-1">{item.role}</h3>
-                <h4 className="text-lg text-slate-300 mb-2 flex items-center gap-2 md:inline-flex md:gap-2">
+                <h3 className="text-xl font-bold text-slate-900 mb-1">{item.role}</h3>
+                <h4 className="text-lg text-slate-600 mb-2 flex items-center gap-2 md:inline-flex md:gap-2">
                    {item.company}
                 </h4>
 
-                <div className="flex flex-col gap-1 text-sm text-slate-400 mb-4">
+                <div className="flex flex-col gap-1 text-sm text-slate-500 mb-4">
                   <div className="flex items-center gap-1">
                     <Calendar size={14} />
                     <span>{item.period}</span>
@@ -61,7 +61,7 @@ const Experience: React.FC = () => {
                 </div>
 
                 {/* left‑aligned bullets */}
-                <ul className="space-y-2 text-sm text-slate-400 list-disc list-inside">
+                <ul className="space-y-2 text-sm text-slate-500 list-disc list-inside">
                   {item.points.map((point, idx) => (
                     <li key={idx} className="leading-relaxed">
                       {point}

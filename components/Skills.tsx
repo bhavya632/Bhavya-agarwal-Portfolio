@@ -22,17 +22,17 @@ const Skills: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
             viewport={{ once: true }}
-            className="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 hover:border-accent/50 transition-colors duration-300"
+            className="bg-white p-6 rounded-xl border border-slate-200 hover:border-accent/50 transition-colors duration-300 shadow-sm"
           >
             <div className="flex items-center gap-3 mb-4 text-accent">
               {getIcon(skillGroup.category)}
-              <h3 className="font-semibold text-lg text-slate-100">{skillGroup.category}</h3>
+              <h3 className="font-semibold text-lg text-slate-800">{skillGroup.category}</h3>
             </div>
             <div className="flex flex-wrap gap-2">
               {skillGroup.items.map((skill) => (
                 <span
                   key={skill}
-                  className="text-sm px-3 py-1 bg-slate-700/50 text-slate-300 rounded-full border border-slate-600/30"
+                  className="text-sm px-3 py-1 bg-slate-100 text-slate-600 rounded-full border border-slate-200"
                 >
                   {skill}
                 </span>
