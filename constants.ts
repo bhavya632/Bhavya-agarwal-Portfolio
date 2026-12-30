@@ -11,6 +11,12 @@ export const RESUME_DATA: ResumeData = {
     resume: 'https://drive.google.com/file/d/1AYGBLdzGBBh9cQnOLNfGVEwW3KqN5J-3/view?usp=sharing',
     location: "Amherst, MA"
   },
+  about: [
+    "My name is Bhavya, and I study Computer Science and Statistics at the University of Massachusetts, Amherst, graduating in May 2027.",
+    "Most of my work puts machine learning in front of real people: an HR assistant built on AWS, a road safety model for Michelin Mobility Intelligence, and an experiment in whether a language model can pass for a character from Friends.",
+    "The rest of my week goes to people directly. I fix laptops, accounts and Wi-Fi at the campus IT service desk, and I look after a community of 100+ residents as a Resident Assistant.",
+    "I'm currently looking for new opportunities in AI/ML Engineering and Data Science."
+  ],
   education: {
     school: "University of Massachusetts, Amherst",
     degree: "B.S. in Computer Science and Statistics",

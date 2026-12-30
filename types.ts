@@ -40,6 +40,7 @@ export interface ResumeData {
   name: string;
   title: string;
   contact: ContactInfo;
+  about: string[];
   education: EducationItem;
   skills: SkillCategory[];
   experience: ExperienceItem[];
