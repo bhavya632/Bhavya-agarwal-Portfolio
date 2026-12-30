@@ -8,98 +8,96 @@ export const RESUME_DATA: ResumeData = {
     phone: "+1 (413)-315-0000",
     linkedin: "https://www.linkedin.com/in/bhavyagarwal/",
     github: "https://github.com/bhavya632",
-    resume: 'https://drive.google.com/file/d/1AYGBLdzGBBh9cQnOLNfGVEwW3KqN5J-3/view?usp=sharing',
+    resume: `${import.meta.env.BASE_URL}Bhavya_Agarwal_Resume.pdf`,
     location: "Amherst, MA"
   },
   about: [
-    "My name is Bhavya, and I study Computer Science and Statistics at the University of Massachusetts, Amherst, graduating in May 2027.",
-    "Most of my work puts machine learning in front of real people: an HR assistant built on AWS, a road safety model for Michelin Mobility Intelligence, and an experiment in whether a language model can pass for a character from Friends.",
-    "The rest of my week goes to people directly. I fix laptops, accounts and Wi-Fi at the campus IT service desk, and I look after a community of 100+ residents as a Resident Assistant.",
+    "My name is Bhavya, and I study Computer Science and Mathematics at the University of Massachusetts, Amherst, graduating in May 2027.",
+    "Most of my work puts machine learning in front of real people: an HR assistant built on AWS, a road safety model for Michelin Mobility Intelligence, and a recipe search that starts from what's in your pantry. Right now I'm researching how to make river routing models learnable end to end.",
+    "The rest of my week goes to people directly. I fix account, hardware and Wi-Fi problems at the campus IT service desk, and I look after a community of 100+ residents as a Resident Assistant.",
     "I'm currently looking for new opportunities in AI/ML Engineering and Data Science."
   ],
   education: {
     school: "University of Massachusetts, Amherst",
-    degree: "B.S. in Computer Science and Statistics",
+    degree: "B.S. in Computer Science and Mathematics",
     graduation: "May 2027",
     coursework: [
-      "Data Structures",
+      "Data Science",
       "Object-Oriented Programming",
-      "Calculus I, II, and III",
-      "Linear Algebra",
-      "Intro to C",
-      "Intro to Computation",
       "ML Foundations",
-      "Programming Methodology",
       "Artificial Intelligence",
-      "Computer Systems",
-      "Statistics",
-      "Azure: AI Fundamentals",
-      "Statistics in Data Science",
-      "Applications of NLP"
+      "Applications of NLP",
+      "Data Visualization"
     ]
   },
   skills: [
     {
       category: "Languages",
-      items: ["Python", "Java", "C", "JavaScript (React.js)", "HTML", "CSS", "SQL", "Typescript"]
+      items: ["Python", "Java", "C", "JavaScript (React.js)", "SQL", "TypeScript", "C++"]
     },
     {
-      category: "Data Science & ML Libraries",
-      items: ["NumPy", "Pandas", "Scikit-Learn", "Matplotlib", "PyTorch", "TensorFlow", "R"]
+      category: "Data Science & ML",
+      items: ["Python (NumPy, Pandas, Scikit-Learn, Matplotlib, PyTorch, TensorFlow)", "R"]
     },
     {
-      category: "Cloud and DevOps",
-      items: ["AWS (Lambda, S3, Bedrock, Kendra, OpenSearch, Cognito, API Gateway, IAM, CloudWatch)", "Azure (AI Search, Logic Apps)", "Serverless Architecture", "CloudFormation", "CI/CD Concepts", "Cost Optimization"]
+      category: "Cloud & DevOps",
+      items: ["AWS (Lambda, S3, Bedrock, Kendra, OpenSearch, Cognito, API Gateway, IAM, CloudWatch)", "Azure (AI Search, Logic Apps)", "Serverless Architecture", "CloudFormation"]
     },
     {
-      category: "Tools and Frameworks",
-      items: ["Git", "Docker", "ServiceNow", "Google Colab", "Streamlit", "Microservices Architecture"]
+      category: "Tools & Frameworks",
+      items: ["Git", "Docker", "ServiceNow", "Claude/Claude Code", "Google Colab", "Streamlit", "Microservices Architecture"]
     }
   ],
   experience: [
     {
       role: "AI/ML Engineering Intern",
-      company: "Center for Data Science, University of Massachusetts Amherst",
+      company: "Center for Data Science, University of Massachusetts Amherst & EOTSS",
       location: "Amherst, MA",
-      period: "March 2025 – Aug 2025",
+      period: "Mar 2025 – Aug 2025",
       points: [
-         "Designed and deployed a scalable, serverless AWS architecture (Lambda, S3, Bedrock, API Gateway) to support 10K+ monthly HR queries that reduced HR query response time by 98.33% , enabling 20+ HR professionals to access scattered policy information efficiently.",
-         "Architected a centralized knowledge retrieval system using Amazon OpenSearch and Kendra, implementing secure IAM role-based access and encrypted S3 storage for large‐scale (20K+ files) indexed content storage, applying prompt engineering to optimize generative AI query accuracy.",
-         "Processed multi-source ingestion pipelines from SharePoint exports, public websites, and internal files using Python scripts, consolidating 6+ data sources into a structured cloud-based knowledge base with defined data architecture."
+        "Designed and deployed a scalable serverless AWS architecture (Lambda, S3, Bedrock, API Gateway) supporting 10K+ monthly HR queries and enabling 20+ HR professionals to access scattered policy information.",
+        "Architected a centralized knowledge retrieval system using Amazon OpenSearch and Bedrock, implementing secure IAM role-based access and encrypted S3 storage for large-scale (20K+ files) indexed content storage, applying prompt engineering to optimize generative AI query accuracy.",
+        "Built Python ingestion pipelines consolidating 6+ sources including SharePoint exports, public websites, and internal files into a single structured cloud knowledge base."
       ]
     },
     {
       role: "ML/AI Fellow",
-      company: "Massachusetts Institute of Technology (MIT) - Break Through Tech AI",
+      company: "Break Through Tech AI @ Massachusetts Institute of Technology (MIT)",
       location: "Boston, MA",
-      period: "May 2024 – April 2025",
+      period: "May 2024 – Apr 2025",
       points: [
-        "Presented ML model findings and cloud deployment strategies to diverse audiences including MIT professors and Michelin Mobility industry mentors, developing skills in communicating complex technical solutions to both technical and business stakeholders.",
-        "Strengthened data science skills through hands-on experimentation with LLMs, model selection, data pre-processing, evaluation, visualization, and real-world code deployment in workshops led by MIT professors, and received a Machine Learning certificate issued by Cornell University.",
-        "Earned a spot in MIT’s Break Through Tech AI Fellowship, selected from over 3,000 applicants, confirming strong AI/ML capabilities."
+        "Applied LLMs, model selection, data preprocessing, evaluation, visualization, and cloud deployment in hands-on projects and workshops led by MIT professors.",
+        "Presented ML model findings and cloud deployment strategies to MIT professors and Michelin Mobility industry mentors, communicating technical solutions to technical and business audiences."
+      ]
+    },
+    {
+      role: "Project Manager & Technical Mentor, AI for Commonwealth (AI4CW)",
+      company: "Center for Data Science, University of Massachusetts Amherst",
+      location: "Amherst, MA",
+      period: "May 2026 – Aug 2026",
+      points: [
+        "Led cross-functional student teams delivering two sponsor chatbot projects (BRPC and UMass HR) through the full SDLC, establishing sprint cadences, code reviews, and stakeholder demos.",
+        "Mentored students on system design, AWS architecture (Bedrock, Lambda, API Gateway), frontend development, and feature scoping while translating sponsor requirements into implementation plans.",
+        "Designed AWS-deployed chatbot architectures with custom frontends by bridging business requirements and technical implementation with organizational clients."
+      ]
+    },
+    {
+      role: "Undergraduate Research Assistant",
+      company: "Fluvial@UMass, Department of Civil & Environmental Engineering",
+      location: "Amherst, MA",
+      period: "Sept 2026 – Present",
+      points: [
+        "Conducting a 4-credit independent study with Prof. Colin Gleason reproducing Hascoet et al. (2026), which reformulates linear time-invariant river routing schemes as block-sparse convolutions so that runoff and routing components can be learned end-to-end instead of propagating deep learning outputs through an external routing scheme.",
+        "Implementing the differentiable routing operator in PyTorch for GPU-accelerated automatic differentiation over river networks, and benchmarking predicted discharge against the routing methods currently used in the lab."
       ]
     },
     {
       role: "IT Service Desk Consultant",
-      company: "University of Massachusetts, Amherst",
+      company: "University of Massachusetts Amherst",
       location: "Amherst, MA",
-      period: "Oct 2025 - Present",
+      period: "Oct 2025 – Present",
       points: [
-        "Delivered technical troubleshooting and cloud-connected system support to 30+ users weekly by diagnosing campus account, hardware, and Wi-Fi issues using the ServiceNow ticketing system and remote-desktop tools, achieving a 95% first-contact resolution rate.",
-        "Improved average resolution time from 30 minutes to 15 minutes during peak periods through efficient triage and problem-solving.",
-        "Collaborated with cross-functional IT teams and identified recurring infrastructure issues and reduced repeat tickets by 20% through documentation and process optimization."
-      ]
-    }
-  ],
-  leadership: [
-    {
-      role: "Resident Assistant",
-      company: "University of Massachusetts, Amherst",
-      location: "Amherst, MA",
-      period: "Aug 2024 – Present",
-      points: [
-        "Lead community development initiatives for 100+ diverse residents, designing and executing monthly events that increased resident participation by 30% and improved overall satisfaction rates.",
-        "Develop and implement conflict resolution strategies that reduced incident reports by 25%, strengthening community cohesion and enhancing the student learning environment."
+        "Support 30+ users weekly by diagnosing campus account, hardware, and Wi-Fi issues through ServiceNow and remote-desktop tools, achieving a 95% first-contact resolution rate."
       ]
     }
   ],
@@ -108,45 +106,58 @@ export const RESUME_DATA: ResumeData = {
       title: "Road Safety Intelligence Model",
       association: "Break Through Tech — Michelin Mobility Intelligence",
       period: "Sept 2024 – Dec 2024",
-      github_repo: "https://github.com/bhavya632/Road-safety-LLM.git",
+      link: { label: "See the code on GitHub", url: "https://github.com/bhavya632/Road-safety-LLM.git" },
       points: [
-       "Designed a data-driven ML solution deployed in a cloud-based environment to detect and classify risk zones, demonstrating that LLM-powered automation for geospatial analysis improved detection accuracy by 25%.",
-       "Created natural language interface in Google Colab, automating data processes and reducing processing time by 40% implementing data preprocessing and visualization workflows."
+        "Built a cloud-deployed ML solution to detect and classify road risk zones, using LLM-powered geospatial automation to improve accident detection accuracy by 25%.",
+        "Created a natural-language interface in Google Colab with Pandas and NumPy to automate data processing."
       ],
-      technologies: ["Python", "ML", "Pandas", "Kepler.gl", "Matplotlib"]
+      technologies: ["Python", "Pandas", "NumPy", "Kepler.gl", "Matplotlib"]
+    },
+    {
+      title: "ChefReserve",
+      association: "Personal Project",
+      period: "Jan 2026 – Apr 2026",
+      link: { label: "Open the live app", url: "https://chef-reserve.vercel.app" },
+      points: [
+        "Built a full-stack recipe search app (React + Flask + Firestore) that matches pantry ingredients to recipes, showing computed match percentages.",
+        "Implemented an AI reranking pipeline using Groq (Llama 3.1 8B) and a BeautifulSoup crawler that scraped and LLM-enriched 500+ recipes, filtering results by cuisine, meal type, and cook time."
+      ],
+      technologies: ["React", "Flask", "Firestore", "Groq", "BeautifulSoup"]
     },
     {
       title: "Airbnb Superhost and Price Prediction Models",
       association: "Personal Project",
-      period: "May 2025 - Aug 2025",
-      github_repo: "https://github.com/bhavya632/AirBnb-Superhost-and-Price-Prediction-model.git",
+      period: "May 2025 – Aug 2025",
+      link: { label: "See the code on GitHub", url: "https://github.com/bhavya632/AirBnb-Superhost-and-Price-Prediction-model.git" },
       points: [
-       "Built an end-to-end ML pipeline in Python using feature engineering and gradient boosting for price prediction and Superhost classification; visualized key drivers with Matplotlib and Seaborn.",
-       "Superhost Prediction: Implemented a regression model to predict Superhost, achieving an accuracy score of 0.69.",
-       "Price Prediction: Created a regression model to estimate listing prices, achieving an R-squared value of 0.53 and a Gradient Boosting Regressor Model achieving an R-squared value of 0.63."
+        "Built an end-to-end ML pipeline in Python using feature engineering and gradient boosting for Airbnb price prediction and Superhost classification.",
+        "Ran exploratory analysis on 50K+ listings and engineered 15+ features including location clusters, amenity scores, and seasonal trends."
       ],
       technologies: ["Python", "Scikit-learn", "Pandas", "Seaborn", "Gradient Boosting"]
-    },
+    }
+  ],
+  leadership: {
+    role: "Resident Assistant",
+    company: "University of Massachusetts, Amherst",
+    location: "Amherst, MA",
+    period: "Aug 2024 – Present",
+    points: [
+      "Lead community development initiatives for 100+ diverse residents, designing and executing monthly events that increased resident participation by 30% and improved overall satisfaction rates.",
+      "Develop and implement conflict resolution strategies that reduced incident reports by 25%, strengthening community cohesion and enhancing the student learning environment."
+    ]
+  },
+  sideProjects: [
     {
       title: "CharacterGPT",
-      association: "UMass Amherst",
       period: "July 2025 – Sept 2025",
-      github_repo: "https://github.com/bhavya632/CharacterGPT.git",
-      points: [
-       "This project explores whether Large Language Models (LLMs) can mimic characters from the TV show Friends and evaluates the degree of memorization versus generalization in their responses.",
-       "We leverage a cleaned transcript dataset, format dialogue into conversational contexts, and then benchmark model outputs using semantic similarity and text generation evaluation metrics."
-      ],
-      technologies: ["Python", "Data Visualization", "Pandas", "NumPy", "tqdm"]
+      summary: "Explores whether large language models can mimic characters from the TV show Friends, and how much of what they say is memorized rather than generalized.",
+      link: { label: "See the code on GitHub", url: "https://github.com/bhavya632/CharacterGPT.git" }
     },
     {
       title: "Word Count Chrome Extension",
-      association: "UMass Amherst",
       period: "Jan 2026 – Feb 2026",
-      github_repo: "https://github.com/bhavya632/WordCount-ChromeExtension.git",
-      points: [
-       "A lightweight Chrome Extension that allows you to count words in any highlighted text directly from the right-click context menu. No copy-pasting required!"
-      ],
-      technologies: ["JavaScript", "Chrome Extension API"]
+      summary: "Counts the words in any highlighted text straight from the right-click menu. No copy-pasting required!",
+      link: { label: "See the code on GitHub", url: "https://github.com/bhavya632/WordCount-ChromeExtension.git" }
     }
   ]
 };

@@ -18,11 +18,23 @@ export interface EducationItem {
   coursework: string[];
 }
 
+export interface Link {
+  label: string;
+  url: string;
+}
+
+export interface SideProject {
+  title: string;
+  period: string;
+  summary: string;
+  link: Link;
+}
+
 export interface ProjectItem {
   title: string;
   association: string;
   period: string;
-  github_repo: string;
+  link: Link;
   points: string[];
   technologies: string[];
 }
@@ -44,6 +56,7 @@ export interface ResumeData {
   education: EducationItem;
   skills: SkillCategory[];
   experience: ExperienceItem[];
-  leadership: ExperienceItem[];
   projects: ProjectItem[];
+  leadership: ExperienceItem;
+  sideProjects: SideProject[];
 }

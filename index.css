@@ -108,6 +108,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .points { list-style: none; padding: 0; }
 .points li + li { margin-top: 0.75em; }
+.side-project + .side-project { margin-top: 1.8em; }
+.side-project .meta { margin-bottom: 0.5em; }
 .built-with { margin: 1.2em 0 0.6em; color: var(--ink-soft); font-style: italic; }
 .coursework { columns: 2; column-gap: 1.5em; padding: 0; list-style: none; }
 .coursework li { break-inside: avoid; padding: 0.22em 0; }

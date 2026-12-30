@@ -1,6 +1,6 @@
 import React from 'react';
 import { RESUME_DATA } from '../constants';
-import { ExperienceItem, ProjectItem } from '../types';
+import { ExperienceItem, Link, ProjectItem } from '../types';
 import { BackCover, FrontCover } from './Cover';
 import Contact from './Contact';
 
@@ -12,7 +12,11 @@ export interface BookPage {
   render: (openPage: (page: number) => void) => React.ReactNode;
 }
 
-const { about, contact, education, experience, leadership, projects, skills } = RESUME_DATA;
+const { about, contact, education, experience, leadership, projects, sideProjects, skills } = RESUME_DATA;
+
+const ExternalLink: React.FC<Link> = ({ label, url }) => (
+  <a href={url} target="_blank" rel="noopener noreferrer">{label}</a>
+);
 
 const Points: React.FC<{ points: string[] }> = ({ points }) => (
   <ul className="points">
@@ -34,7 +38,7 @@ const Project: React.FC<{ item: ProjectItem }> = ({ item }) => (
     <p className="meta">{item.association}<br />{item.period}</p>
     <Points points={item.points} />
     <p className="built-with">Built with {item.technologies.join(', ')}.</p>
-    <a href={item.github_repo} target="_blank" rel="noopener noreferrer">See the code on GitHub</a>
+    <ExternalLink {...item.link} />
   </article>
 );
 
@@ -85,14 +89,21 @@ const Skills: React.FC = () => (
   </dl>
 );
 
-const EverythingElse: React.FC = () => (
+const SideProjects: React.FC = () => (
   <>
-    {leadership.map((item) => <Role key={item.role} item={item} />)}
+    {sideProjects.map((item) => (
+      <article key={item.title} className="side-project">
+        <h3>{item.title}</h3>
+        <p className="meta">{item.period}</p>
+        <p>{item.summary}</p>
+        <ExternalLink {...item.link} />
+      </article>
+    ))}
     <h4>Find me elsewhere</h4>
     <ul className="links">
-      <li><a href={contact.github} target="_blank" rel="noopener noreferrer">GitHub</a></li>
-      <li><a href={contact.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-      <li><a href={contact.resume} target="_blank" rel="noopener noreferrer">Resume</a></li>
+      <li><ExternalLink label="GitHub" url={contact.github} /></li>
+      <li><ExternalLink label="LinkedIn" url={contact.linkedin} /></li>
+      <li><ExternalLink label="Resume" url={contact.resume} /></li>
     </ul>
   </>
 );
@@ -116,7 +127,8 @@ export const buildPages = (): BookPage[] => {
     { chapter: 'Skills', render: () => <Skills /> },
     ...chapterOf('Experience', experience, (item) => <Role item={item} />),
     ...chapterOf('Projects', projects, (item) => <Project item={item} />),
-    { chapter: 'Everything Else', render: () => <EverythingElse /> },
+    { chapter: 'Everything Else', render: () => <Role item={leadership} /> },
+    { render: () => <SideProjects /> },
     { chapter: 'About Me', render: () => <AboutMe /> },
     { chapter: 'Write to Me', render: () => <Contact /> },
     { isCover: true, render: () => <BackCover /> },
